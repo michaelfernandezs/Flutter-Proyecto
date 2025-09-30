@@ -25,7 +25,7 @@ class HomePage extends StatelessWidget {
               title: Text("Filas y columnas"),
               leading: Icon(Icons.view_column),
               trailing: Icon(Icons.arrow_forward_ios),
-              onTap: () {},
+              onTap: () {Navigator.pushNamed(context, '/colraw');},
             ),
              ListTile(
               title: Text("cards"),
@@ -33,6 +33,13 @@ class HomePage extends StatelessWidget {
               trailing: Icon(Icons.arrow_forward_ios),
               onTap: () {},
             ),
+            ListTile(
+              title: Text("Ejercicios"),
+              leading: Icon(Icons.calculate),
+              trailing: Icon(Icons.arrow_forward_ios),
+              onTap: () {Navigator.pushNamed(context, '/ejercicios');},
+            )
+              
           ],
         )
       );
