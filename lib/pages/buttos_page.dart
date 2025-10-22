@@ -1,3 +1,4 @@
+import 'package:first_app_flutter/widgets/appbar.dart';
 import 'package:flutter/material.dart';
 
 class ButtonsPage extends StatelessWidget {
@@ -18,11 +19,8 @@ class ButtonsPage extends StatelessWidget {
     );
 
     return Scaffold(
-      appBar: AppBar(
-        title: const Text('Botones'),
-        centerTitle: true,
-        backgroundColor: const Color.fromARGB(255, 2, 13, 167),
-        foregroundColor: Colors.white,
+      appBar: AppBarWidget(
+        title: 'Botonesss',
       ),
       body: Padding(
         padding: const EdgeInsets.all(15.0),
