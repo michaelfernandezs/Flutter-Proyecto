@@ -1,5 +1,8 @@
 import 'package:first_app_flutter/pages/calulator.dart';
+import 'package:first_app_flutter/pages/carro2.dart';
+import 'package:first_app_flutter/pages/imc.dart';
 import 'package:first_app_flutter/pages/pages.dart';
+import 'package:first_app_flutter/widgets/gender_selector.dart';
 import 'package:flutter/material.dart';
 import 'package:first_app_flutter/models/models.dart';
 
@@ -34,9 +37,12 @@ class AppRoutes {
         icon: Icons.view_in_ar,
         name: 'Containers',
         screen: const Cards()),
-        MenuOption(route: 'cards', icon: Icons.work_outline_rounded, name: 'Dialogs', screen: const Dialogos()),
-        MenuOption(route: 'Dialogs', icon: Icons.chat, name: 'Dialogs', screen: const Dialogos()),
-        MenuOption(route: 'Calculator', icon: Icons.chat, name: 'Calculator', screen: const CalculatorPage())
+        MenuOption(route: 'cards', icon: Icons.work_outline_rounded, name: 'Dialogs', screen: const ChatPage()),
+
+        MenuOption(route: 'Calculator', icon: Icons.calculate_rounded, name: 'Calculator', screen: const CalculatorPage()),
+         MenuOption(route: 'Hola', icon: Icons.safety_check, name: 'Hola', screen: const Hola()),
+          MenuOption(route: 'Hola', icon: Icons.safety_check, name: 'IMC', screen: const ImcResultCard())
+        
 
 
 
